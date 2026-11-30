@@ -40,12 +40,3 @@ A deep learning time series forecasting project built in Python using TensorFlow
 * **Temporal splits matter:** Weather data exhibits strong daily and seasonal cycles; evaluating on future chronological blocks reflects real-world forecasting rather than random train/test splits.
 * **Cyclical encoding:** Sine/cosine features capture periodic daily and yearly cycles without introducing artificial jumps at midnight or year-end boundaries.
 * **Model complexity vs. performance:** Lighter architectures like **1D CNN** and **GRU** can achieve competitive accuracy with fewer parameters and faster training times compared to standard LSTMs, depending on the window length and task.
-
----
-
-## Getting Started
-
-1. **Clone the repository:**
-   ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
